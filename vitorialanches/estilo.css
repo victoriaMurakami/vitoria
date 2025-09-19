@@ -1,0 +1,145 @@
+/*-------------INICIO------------*/
+/* Fonte padrão do site */
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: #333;
+    background-color: #fde9c6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #F68F26;
+    height: 70px;              /* header fino */
+    display: flex;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative; /* necessário pro truque do nav centralizado */
+}
+
+/* Logo maior, levemente à esquerda */
+.logo {
+    position: relative;
+    top: 10px;
+    margin-right: 40px; /* afasta a logo do menu */
+}
+
+.logo img {
+    height: 110px;
+    width: auto;
+}
+
+/* Menu centralizado absoluto */
+nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); /* centraliza no meio do header */
+    display: flex;
+    gap: 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+/*-------------LOGIN---------------------*/
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    background-color: #fde9c6;
+    font-family: 'Poppins', sans-serif;
+}
+
+.login-container {
+    display: flex;
+    width: 800px;
+    height: 450px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Lado direito */
+.login-right {
+    flex: 1;
+    background: #fde9c6;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-right h3 {
+    color: #F68F26;
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-form label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+.login-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.login-form button {
+    background: #F68F26;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.login-form button:hover {
+    background: #d97706;
+}
+
+.signup-link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+.signup-link a {
+    color: #F68F26;
+    font-weight: bold;
+    text-decoration: none;
+}
+.signup-link a:hover {
+    text-decoration: underline;
+}
